@@ -10,6 +10,8 @@
 
 Planning, scheduling and constraint problems as QUBO (quadratic unconstrained binary optimization) and Ising models: encoders, decoders, penalty tuning, classical samplers and export for quantum annealers.
 
+Part of the [planning and search crates](https://planningandsearch.rs/); see also this crate's [overview page](https://planningandsearch.rs/crates/planning-qubo/).
+
 ## Who this is for
 
 - **Anyone who wants a planning problem as a QUBO or Ising model.** Encoders turn
